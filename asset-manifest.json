@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/Interior/static/js/main.e7bfc711.js",
+    "static/js/453.54643c1d.chunk.js": "/Interior/static/js/453.54643c1d.chunk.js",
+    "index.html": "/Interior/index.html",
+    "main.e7bfc711.js.map": "/Interior/static/js/main.e7bfc711.js.map",
+    "453.54643c1d.chunk.js.map": "/Interior/static/js/453.54643c1d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.e7bfc711.js"
+  ]
+}
